@@ -4,6 +4,14 @@ Welcome to the Internet Network Design Simulator! This application demonstrates 
 
 ## Getting Started
 
+This project uses Python's standard library plus one external dependency: **PyQt6** for the GUI.
+
+If you are starting from a fresh environment, install the project dependencies first:
+
+```powershell
+pip install -r requirements.txt
+```
+
 To launch the simulator, ensure your virtual environment is activated and run the main entry point:
 
 ```powershell
